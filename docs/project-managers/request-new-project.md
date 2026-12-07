@@ -109,7 +109,7 @@ When a proposal is accepted, the portal creates the project.
 It also orders the resources you asked for, so you do not order them yourself.
 REANNZ reviews those orders and makes recommendations if need be.
 
-## Order an allocation
+## Order a resource allocation
 
 Your project needs a project code before you order.
 A sync job assigns the code, usually within an hour of creating the project.
