@@ -56,7 +56,7 @@ The message that follows tells you which type of link you used.
 
 **Approved automatically.**
 The portal shows **Project created in** your organisation and opens the new project.
-Go on to [order an allocation](#order-an-allocation).
+Go on to [order a resource allocation](#order-a-resource-allocation).
 
 **Needs approval.**
 The portal shows **Request submitted** and opens your permission requests.
@@ -85,7 +85,7 @@ If you have not used the portal before, you get an email invitation.
 Open the link in it and log in with **Sign in with Tuakiri** to accept.
 
 The project then appears under **Projects**.
-Go on to [order an allocation](#order-an-allocation).
+Go on to [order a resource allocation](#order-a-resource-allocation).
 
 ## Apply to a call
 
