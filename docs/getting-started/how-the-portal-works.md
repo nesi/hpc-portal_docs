@@ -23,6 +23,8 @@ Its organisation owners decide what projects at the institution may use.
 **Project.** A piece of research.
 Every project belongs to one organisation and has a team.
 Each project gets a project code, for example `bsi0NNNN`.
+The project code is also the project's Slurm account on Mahuika.
+The portal shows the project name, so the code appears mainly in resource names.
 
 **Resource.** An allocation the project holds on a service,
 such as compute on Mahuika or storage on Freezer.
