@@ -32,7 +32,7 @@ Find the code in the resource name instead:
 2. Go to **Projects**, open your project and click the **Resources** tab.
 3. Read the resource name.
    The project code is the part before the hyphen.
-   For `bsi0NNNN-12345`, the Slurm account is `bsi0NNNN`.
+   For the resource name `bsi0NNNN-12345`, the project code and Slurm account is `bsi0NNNN`.
 
 If the name does not start with a code like this, ask your project manager.
 [TODO: confirm another place the code shows, for example a field on the resource page.]

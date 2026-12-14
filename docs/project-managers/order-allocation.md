@@ -36,7 +36,8 @@ To change an allocation you already have, see [Change allocation limits](change-
    Confirm whether the form picks up the project or has a **Project** field to set.]
 4. Find the **Mahuika** offering and click [TODO: button label, for example **Order**].
 5. Next to the resource name, click **Suggest name**.
-   The name should start with your project code, for example `bsi0NNNN-1`.
+   The name should start with your project code.
+   For example, the name `bsi0NNNN-1` starts with the project code `bsi0NNNN`.
    If it starts with your project name instead, the code is not ready yet.
    Leave the form and try again later.
    Keep the code at the start of the name.

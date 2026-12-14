@@ -63,7 +63,7 @@ Click **Details** to open a project.
 | Field | Meaning |
 | --- | --- |
 | Offering | The service, for example **Mahuika** or **Freezer**. |
-| Name | Starts with the project code, for example `bsi0NNNN-12345`. On Mahuika, the project code is the Slurm account. |
+| Name | Starts with the project code. In the name `bsi0NNNN-12345`, the project code is `bsi0NNNN`. On Mahuika, the project code is the Slurm account. |
 | **Termination date** | When the allocation ends. |
 | Usage | Current usage against each limit, for example compute, project storage and scratch storage. |
 | **Usage history** | A chart of usage over time. |
