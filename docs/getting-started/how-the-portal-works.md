@@ -26,7 +26,7 @@ Each project gets a project code, for example `bsi0NNNN`.
 The project code is also the project's Slurm account on Mahuika.
 The portal shows the project name, so the code appears mainly in resource names.
 
-**Resource.** An allocation the project holds on a service,
+**Resource.** Short for resource allocation: what the project holds on a service,
 such as compute on Mahuika or storage on Freezer.
 Each resource has limits and an end date, called the **Termination date**.
 
@@ -72,7 +72,7 @@ A project manager requests it, and an organisation owner approves it.
 REANNZ does not review it, so the new date applies at once.
 
 A new end date does not change limits.
-To renew *and* grow an allocation, make both requests.
+To renew *and* grow a resource allocation, make both requests.
 
 ## Renewing is not a new project
 

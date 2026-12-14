@@ -1,6 +1,6 @@
 ---
-title: Check allocation usage
-description: How project managers see usage against limits for all their allocations, and which of their requests are still waiting.
+title: Check resource allocation usage
+description: How project managers see usage against limits for all their resource allocations, and which of their requests are still waiting.
 created_at: '2026-11-13'
 tags:
 - how-to
@@ -8,7 +8,7 @@ tags:
 - allocation
 ---
 
-The **REANNZ allocations** page shows all your allocations on one screen,
+The **REANNZ allocations** page shows all your resource allocations on one screen,
 with usage against each limit and the end date.
 It also shows which of your requests are still waiting, and for whom.
 
@@ -29,24 +29,24 @@ and does not bring you back.
 ## See usage against limits
 
 Under **Views**, click **Resource allocation usage**.
-The table lists your active allocations, the fullest first.
+The table lists your active resource allocations, the fullest first.
 
 - **Usage vs limit** shows usage against each limit, with its unit.
 - **Status** shows the highest percentage across the components.
-- **End date** shows when the allocation ends.
+- **End date** shows when the resource allocation ends.
 
-The tiles count allocations **At or above 80%** of a limit and **Over limit**.
+The tiles count resource allocations **At or above 80%** of a limit and **Over limit**.
 Click **Export CSV** to download the list.
 
-When an allocation nears a limit, ask for more.
-See [Change allocation limits](change-limits.md).
+When a resource allocation nears a limit, ask for more.
+See [Change resource allocation limits](change-limits.md).
 When its end date is close, ask for a new one.
 See [Extending a request](extend-request.md).
 
 ## See your waiting requests
 
 Under **Views**, click **Pending requests**.
-The list shows your new allocations and limit changes that are not done yet, oldest first.
+The list shows your new resource allocations and limit changes that are not done yet, oldest first.
 
 | Waiting for | Meaning |
 | --- | --- |

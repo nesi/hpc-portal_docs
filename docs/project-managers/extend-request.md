@@ -1,20 +1,20 @@
 ---
-title: Extending a Request - Renew an Allocation
+title: Extending a Request - Renew a Resource Allocation
 created_at: '2026-09-29'
 tags:
 - how-to
 - project-manager
 - allocation
-description: How to extend the end date or change the limits of a Mahuika or Freezer allocation in the REANNZ HPC Portal.
+description: How to extend the end date or change the limits of a Mahuika or Freezer resource allocation in the REANNZ HPC Portal.
 ---
 
-Allocations on Mahuika and Freezer have an end date.
-To keep using an allocation past that date, ask for a new end date in the
+Resource allocations on Mahuika and Freezer have an end date.
+To keep using a resource allocation past that date, ask for a new end date in the
 [REANNZ HPC Portal](https://hpc-portal.reannz.co.nz).
-To make an allocation bigger or smaller, change its limits.
+To make a resource allocation bigger or smaller, change its limits.
 
 These are two separate requests, approved by different people.
-To renew *and* grow an allocation, make both.
+To renew *and* grow a resource allocation, make both.
 
 !!! note "Renew your existing project"
     To renew a project, use the steps on this page.
@@ -26,7 +26,7 @@ To renew *and* grow an allocation, make both.
 - You need a role on the project. See [your roles in the HPC Portal](../getting-started/portal-reference.md#roles).
 - Make your request **before** the current end date.
   The portal does not accept an end date in the past,
-  and an allocation may be removed once its end date has passed.
+  and a resource allocation may be removed once its end date has passed.
 - Request well ahead. Do not wait for a reminder.
 - The portal emails a reminder 7 days and 1 day before the end date.
 
@@ -37,12 +37,12 @@ An organisation owner at your institution approves it.
 
 1. Log in to [https://hpc-portal.reannz.co.nz](https://hpc-portal.reannz.co.nz) with **Sign in with Tuakiri**.
    See [logging in to the HPC Portal](../getting-started/portal-overview.md#log-in).
-2. Open the resource: go to **Projects**, open your project, click the **Resources** tab and select the allocation.
+2. Open the resource: go to **Projects**, open your project, click the **Resources** tab and select the resource allocation.
 3. Click **Actions**, then **Request end date change**.
 4. In **Requested end date**, pick the new end date.
 5. In **Comment**, explain why you need the extension.
    Whoever reviews it sees only the date and your comment, so include:
-    - what the allocation is used for;
+    - what the resource allocation is used for;
     - your recent usage, for example compute used against the limit;
     - what you expect to need over the new period.
 6. Click **Send for Approval**.
@@ -66,11 +66,11 @@ If you do not know who approves requests at your institution,
 or the request is waiting too long,
 [Contact our Support Team](mailto:support@nesi.org.nz?subject=HPC%20Portal%20Request).
 
-## Change allocation limits
+## Change resource allocation limits
 
 Project managers can change limits, such as compute or storage.
 Project members cannot; ask your project manager.
-For the full steps, see [Change allocation limits](change-limits.md).
+For the full steps, see [Change resource allocation limits](change-limits.md).
 
 1. Open the resource as above.
 2. Click **Actions**, then **Change limits**.
@@ -86,9 +86,9 @@ The new limits apply when REANNZ marks the order done.
     The portal does not email you when REANNZ finishes its review or marks the order done.
     Open the resource. It shows **OK** with the new limits when the change is in place.
 
-## Allocation size limits
+## Resource allocation size limits
 
-Allocations are subject to the size and duration limits in force at the time,
+Resource allocations are subject to the size and duration limits in force at the time,
 and to approval by your institution.
 See [Project Extensions and New Allocations on Existing Projects](https://docs.nesi.org.nz/Getting_Started/Allocations/Allocations_and_Extensions/)
 for more details.

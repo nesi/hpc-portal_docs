@@ -17,8 +17,8 @@ There are three ways to get a new project:
 | [Apply to a call](#apply-to-a-call) | Your organisation runs a call for proposals. No organisation runs one at present. |
 
 Whichever route you use, you become the project's project manager.
-An organisation owner approves the allocation for it.
-REANNZ then reviews the allocation and makes recommendations if need be.
+An organisation owner approves the resource allocation for it.
+REANNZ then reviews the resource allocation and makes recommendations if need be.
 
 Organisation owners, see [For organisation owners](#for-organisation-owners).
 
@@ -111,7 +111,7 @@ REANNZ reviews those orders and makes recommendations if need be.
 
 ## Order a resource allocation
 
-Once the project exists, order an allocation for it.
+Once the project exists, order a resource allocation for it.
 See [Order a resource allocation](order-allocation.md).
 
 ## For organisation owners
@@ -119,7 +119,7 @@ See [Order a resource allocation](order-allocation.md).
 As an organisation owner, you share your organisation's link,
 approve project requests that come through it,
 and create projects for researchers who ask you.
-You also approve the allocation order for each new project.
+You also approve the resource allocation order for each new project.
 See [Approve an order](../access-enablers/approve-requests.md#approve-an-order).
 For all of this on one page, see [Create projects](../access-enablers/create-projects.md).
 
@@ -169,7 +169,7 @@ When you approve, the portal creates the project and emails the requester.
 With a link that is approved automatically, there is nothing to approve.
 The portal does not email you, so check **User permission requests** to see who has used it.
 
-Either way, the allocation order comes to you next.
+Either way, the resource allocation order comes to you next.
 See [Approve an order](../access-enablers/approve-requests.md#approve-an-order).
 
 ### Create a project
@@ -195,4 +195,4 @@ you can click **Add** → **Member** instead, find them under **User**,
 choose the role and click **Add role**.
 
 The project gets its project code automatically, as for a link.
-The researcher then orders the allocation, and the order comes to you.
+The researcher then orders the resource allocation, and the order comes to you.

@@ -1,6 +1,6 @@
 ---
 title: Review pending requests
-description: How organisation owners approve, reject or edit allocation orders in bulk on the REANNZ allocations page.
+description: How organisation owners approve, reject or edit resource allocation orders in bulk on the REANNZ allocations page.
 created_at: '2026-11-13'
 tags:
 - how-to
@@ -11,7 +11,7 @@ tags:
 The **REANNZ allocations** page lists every order waiting in your organisation on one screen.
 You can approve or reject several at once, and edit the requested limits before you approve.
 
-It covers orders only: new allocations, limit changes and terminations.
+It covers orders only: new resource allocations, limit changes and terminations.
 Project requests and end date changes still wait where
 [Approving requests](approve-requests.md#find-pending-requests) says.
 
@@ -38,7 +38,7 @@ Requests are listed oldest first. Each row shows:
 | Column | Meaning |
 | --- | --- |
 | Request | The order name and who asked. Click the name to open the order in the portal. |
-| Type | **Create** for a new allocation, **Update** for a limit change, **Terminate** to end one. |
+| Type | **Create** for a new resource allocation, **Update** for a limit change, **Terminate** to end one. |
 | Limits and usage | Each component as current → requested, with its unit. The bar is usage; the tick is the requested limit. |
 | Waiting for | **Org owner** means an owner in your organisation, such as you. **REANNZ review** means an owner has approved it. |
 | Submitted | How long ago the request was made. |
@@ -47,9 +47,9 @@ Use the search box, or the **Organisation**, **Offering**, **Type** and **Waitin
 
 The page does not refresh by itself. Reload it to see new requests.
 
-!!! warning "Terminate requests end an allocation"
+!!! warning "Terminate requests end a resource allocation"
     A **Terminate** request shows its limits as **removed**.
-    Approving it ends the allocation.
+    Approving it ends the resource allocation.
 
 ## Approve or reject
 
@@ -93,4 +93,4 @@ Once you approve a request, you can no longer edit it.
 ## Further reading
 
 - To approve orders one at a time in the portal, see [Approve an order](approve-requests.md#approve-an-order).
-- To watch usage across your organisation, see [Monitor allocation usage](allocation-usage.md).
+- To watch usage across your organisation, see [Monitor resource allocation usage](allocation-usage.md).

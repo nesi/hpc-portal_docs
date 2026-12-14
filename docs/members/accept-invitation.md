@@ -42,7 +42,7 @@ To turn down an invitation, tell your project manager.
 1. Click **Projects** in the sidebar.
 2. Find the project card and click **Details**.
 
-The **Resources** tab shows the project's allocations.
+The **Resources** tab shows the project's resource allocations.
 The **Team** tab shows who else is in the project.
 See [Open a project](../getting-started/portal-overview.md#open-a-project).
 

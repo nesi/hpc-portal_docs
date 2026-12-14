@@ -12,7 +12,7 @@ tags:
 
 A resource allocation gives your project compute and storage on Mahuika.
 Order one for a new project, or add another to an existing project.
-To change a resource allocation you already have, see [Change allocation limits](change-limits.md).
+To change a resource allocation you already have, see [Change resource allocation limits](change-limits.md).
 
 ## Before you start
 

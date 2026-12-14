@@ -8,10 +8,10 @@ tags:
 - allocation
 ---
 
-An order is a request to create or change an allocation:
+An order is a request to create or change a resource allocation:
 
-- a new allocation; see [Order a resource allocation](order-allocation.md);
-- a limit change; see [Change allocation limits](change-limits.md);
+- a new resource allocation; see [Order a resource allocation](order-allocation.md);
+- a limit change; see [Change resource allocation limits](change-limits.md);
 - a new end date; see [Extending a request](extend-request.md).
 
 Each order goes to an organisation owner at your institution for approval,
@@ -31,12 +31,12 @@ The portal has no orders tab on the project. Use one of these instead.
 3. To see one project only, filter by **Project**.
 
 **Waiting requests at a glance.**
-The **Pending requests** view on the REANNZ allocations page shows who each request is waiting for.
-See [Check allocation usage](allocation-usage.md#see-your-waiting-requests).
+The **Pending requests** view on the **REANNZ allocations** page shows who each request is waiting for.
+See [Check resource allocation usage](allocation-usage.md#see-your-waiting-requests).
 
 **Orders for one resource.**
 
-1. Open the resource: go to **Projects**, open your project, click the **Resources** tab and select the allocation.
+1. Open the resource: go to **Projects**, open your project, click the **Resources** tab and select the resource allocation.
 2. Click the **Resource metadata** tab, then **Order history**.
 
 ## Order states
@@ -50,7 +50,7 @@ See [Check allocation usage](allocation-usage.md#see-your-waiting-requests).
 | Done | The change is in place. |
 | Rejected | Declined. The portal does not email you; ask your organisation owner why. |
 | Canceled | Withdrawn. Nothing changed. |
-| Erred | Something went wrong. [Contact our Support Team](mailto:support@nesi.org.nz?subject=HPC%20Portal%20Request) or [raise a support request](../getting-started/get-help.md). Quote your project code and allocation name. |
+| Erred | Something went wrong. [Contact our Support Team](mailto:support@nesi.org.nz?subject=HPC%20Portal%20Request) or [raise a support request](../getting-started/get-help.md). Quote your project code and resource allocation name. |
 
 If an order waits too long for your institution,
 ask an organisation owner there to check it.
@@ -72,10 +72,10 @@ Check the resource instead.
 
 | Resource state | Meaning |
 | --- | --- |
-| Creating | A new allocation is being set up, or is waiting for its start date. |
+| Creating | A new resource allocation is being set up, or is waiting for its start date. |
 | Updating | A limit change is being applied. |
-| OK | The allocation is ready, with the limits shown. |
-| Erred | Something went wrong. [Contact our Support Team](mailto:support@nesi.org.nz?subject=HPC%20Portal%20Request). Quote your project code and allocation name. |
+| OK | The resource allocation is ready, with the limits shown. |
+| Erred | Something went wrong. [Contact our Support Team](mailto:support@nesi.org.nz?subject=HPC%20Portal%20Request). Quote your project code and resource allocation name. |
 
-When a new allocation shows **OK**, your team can use it.
+When a new resource allocation shows **OK**, your team can use it.
 Point them to [Access Mahuika](../members/access-mahuika.md).
