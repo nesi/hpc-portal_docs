@@ -20,7 +20,7 @@ See [Extending a request](extend-request.md).
 - You need the **Project manager** role on the project.
   Project members cannot change limits; ask your project manager.
 - The allocation must already exist.
-  For a new allocation, see [Order a resource allocation](request-new-project.md#order-a-resource-allocation).
+  For a new allocation, see [Order a resource allocation](order-allocation.md).
 - Check current usage first.
   Open the resource and look at its **Usage history** chart.
 

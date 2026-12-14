@@ -1,5 +1,5 @@
 ---
-title: Requesting a New Project
+title: Request a new project
 created_at: '2026-10-27'
 tags:
 - how-to
@@ -111,32 +111,8 @@ REANNZ reviews those orders and makes recommendations if need be.
 
 ## Order a resource allocation
 
-Your project needs a project code before you order.
-A sync job assigns the code, usually within an hour of creating the project.
-
-1. Open your project and go to the **REANNZ Marketplace**.
-2. Choose the offering, for example **Mahuika**.
-3. Next to the resource name, click **Suggest name**.
-   The suggested name should start with your project code, for example `bsi0NNNN-1`.
-   If it starts with your project name instead, the code is not ready yet.
-   Leave the order form and try again later.
-4. Enter the limits you need.
-5. Under **Final configuration**, set a **Start date** if the allocation should wait until a later date.
-   Leave it blank to have it set up as soon as the order is approved.
-   See [Choose a start date](track-order.md#choose-a-start-date).
-6. Submit the order.
-
-The order goes to an organisation owner at your institution for approval.
-REANNZ then reviews it and makes recommendations if need be.
-The allocation is set up after that review,
-or on the start date if you set one.
-It is ready once REANNZ marks the order done.
-
-!!! note "Check the order status in the portal"
-    The portal sends no email when REANNZ finishes its review, when provisioning finishes,
-    or when a limit change completes.
-    It also sends no email when an order is declined, so ask your organisation owner for the outcome.
-    Check the resource instead. It shows **OK** when the allocation is ready.
+Once the project exists, order an allocation for it.
+See [Order a resource allocation](order-allocation.md).
 
 ## For organisation owners
 

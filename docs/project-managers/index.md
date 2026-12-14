@@ -20,9 +20,10 @@ Follow these steps in order. Each one builds on the last.
 
 ## Set up your project
 
-1. **[Request a new project](request-new-project.md)** and order an allocation.
-2. **[Track your order](track-order.md)** until the resource shows **OK**.
-3. **[Invite your team](invite-team.md)**.
+1. **[Request a new project](request-new-project.md)**.
+2. **[Order a resource allocation](order-allocation.md)** for it.
+3. **[Track your order](track-order.md)** until the resource shows **OK**.
+4. **[Invite your team](invite-team.md)**.
 
 You are set up when your resource shows **OK** and your team is under **Team** → **Active**.
 

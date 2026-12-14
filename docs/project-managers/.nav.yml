@@ -1,4 +1,5 @@
 nav:
   - index.md
   - request-new-project.md
+  - order-allocation.md
   - "*"
