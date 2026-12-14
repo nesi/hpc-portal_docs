@@ -20,8 +20,9 @@ To change an allocation you already have, see [Change allocation limits](change-
   Project members cannot order; ask your project manager.
 - The project needs a project code.
   A sync job assigns it, usually within an hour of creating the project.
-  [TODO: where the project code shows, for example on the project's **Details** tab.]
-  If there is no code yet, wait and check again later.
+  The portal shows the project name, not the code.
+  To check the code is ready, use **Suggest name** in step 5.
+  To find a project by its code, type the code in [TODO: search control label].
 - Decide how much you need.
   Compute is in RSU and storage in TiB.
   Allocations are subject to the size and duration limits in force at the time.
