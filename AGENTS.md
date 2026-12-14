@@ -43,7 +43,7 @@ The site follows [Diátaxis](https://diataxis.fr/). Each page is one type. Don't
 | Explanation | `explanation` | Why and how things work | `getting-started/how-the-portal-works.md` |
 
 - Tag every page with exactly one type, plus its persona tag.
-- Persona tasks are how-tos. Name them by the goal ("Change allocation limits").
+- Persona tasks are how-tos. Name them by the goal ("Change resource allocation limits").
 - Persona `index.md` pages are onboarding paths. They link pages in order and have no type tag.
 - Release notes have no type tag.
 - New concepts go in the explanation page. New terms go in the reference page.
@@ -55,6 +55,8 @@ The site follows [Diátaxis](https://diataxis.fr/). Each page is one type. Don't
 - Tags must be in `tags_allowed` in `zensical.toml`.
 - No H1 in the body. Start at `##`. Sentence-case headings.
 - Say REANNZ, Mahuika, HPC Portal. Use portal terms: resource, order, offering, team, RSU.
+- Say **resource allocation**, never bare "allocation". The portal lists *Resources*, not allocations. Exceptions: tags, URLs, code, titles of external pages and past release notes.
+- On Mahuika, the project code is the Slurm account. A resource name starts with it: in `bsi0NNNN-12345` the code is `bsi0NNNN`. Do not say this for other services.
 - Links: relative for pages in this site. Absolute `https://docs.nesi.org.nz/...` for the support docs.
 - Moving a page? Add an entry to `[project.plugins.redirects.redirect_maps]`.
 - Images need descriptive alt text. Store them in `docs/assets/images/`.
