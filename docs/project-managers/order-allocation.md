@@ -1,6 +1,6 @@
 ---
 title: Order a resource allocation
-description: How project managers order a Mahuika allocation for a new or existing project, with an optional start date.
+description: How project managers order a Mahuika resource allocation for a new or existing project, with an optional start date.
 created_at: '2026-12-14'
 tags:
 - how-to
@@ -10,9 +10,9 @@ tags:
 
 <!-- DRAFT: replace every [TODO: ...] with the label shown in the portal, then delete this comment. -->
 
-An allocation gives your project compute and storage on Mahuika.
+A resource allocation gives your project compute and storage on Mahuika.
 Order one for a new project, or add another to an existing project.
-To change an allocation you already have, see [Change allocation limits](change-limits.md).
+To change a resource allocation you already have, see [Change allocation limits](change-limits.md).
 
 ## Before you start
 
@@ -25,7 +25,7 @@ To change an allocation you already have, see [Change allocation limits](change-
   To find a project by its code, type the code in [TODO: search control label].
 - Decide how much you need.
   Compute is in RSU and storage in TiB.
-  Allocations are subject to the size and duration limits in force at the time.
+  Resource allocations are subject to the size and duration limits in force at the time.
   See [Project Extensions and New Allocations on Existing Projects](https://docs.nesi.org.nz/Getting_Started/Allocations/Allocations_and_Extensions/).
 
 ## Place the order
@@ -46,7 +46,7 @@ To change an allocation you already have, see [Change allocation limits](change-
 6. Enter your limits:
    - [TODO: compute field label] in RSU;
    - [TODO: storage field label] in TiB.
-7. Under **Final configuration**, set a **Start date** if the allocation should wait.
+7. Under **Final configuration**, set a **Start date** if the resource allocation should wait.
    Leave it blank to have it set up as soon as the order is approved.
    See [Choose a start date](#choose-a-start-date).
 8. Click [TODO: submit button label].
@@ -71,13 +71,13 @@ Setup then starts automatically. You do not need to do anything.
 - If approval comes after the start date, setup starts as soon as REANNZ finishes its review.
 - To change the start date after you submit,
   [contact our Support Team](mailto:support@nesi.org.nz?subject=HPC%20Portal%20start%20date).
-  Quote your project code and allocation name.
+  Quote your project code and resource allocation name.
 
 ## What happens next
 
 1. An organisation owner at your institution approves or declines the order.
 2. REANNZ then reviews it and makes recommendations if need be.
-3. The allocation is set up after that review, or on the start date if you set one.
+3. The resource allocation is set up after that review, or on the start date if you set one.
 
 The portal sends no email at these steps, nor when an order is declined.
 Ask your organisation owner if you need the outcome.
