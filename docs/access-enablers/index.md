@@ -31,7 +31,7 @@ and its **Team** → **Group invitations**.
 
 ## Optional
 
-- **[Monitor allocation usage](allocation-usage.md)** across your organisation.
-- **[Monitor allocations with the API](monitor-with-api.md)**.
+- **[Monitor resource allocation usage](allocation-usage.md)** across your organisation.
+- **[Monitor resource allocations with the API](monitor-with-api.md)**.
 
 Look up roles and screens in the [Portal reference](../getting-started/portal-reference.md).

@@ -10,7 +10,7 @@ description: How a service provider registers, creates an offering with componen
 !!! warning "Draft"
     This page is a stub. Steps are not yet confirmed on the REANNZ HPC Portal.
 
-An offering is a service that projects can order, such as an allocation on Mahuika.
+An offering is a service that projects can order, such as a resource allocation on Mahuika.
 It stays a draft until it is activated.
 
 ## Before you start

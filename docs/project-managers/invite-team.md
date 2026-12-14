@@ -14,7 +14,7 @@ You manage the team from the project's **Team** tab.
 
 | Role | Give it to | What they can do |
 | --- | --- | --- |
-| Project member | Researchers who use the allocation | View the project and its resources. |
+| Project member | Researchers who use the resource allocation | View the project and its resources. |
 | Project manager | You and any co-leads | Manage the team, change limits and request end date changes. |
 
 A project can have more than one project manager.

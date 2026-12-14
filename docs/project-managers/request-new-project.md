@@ -1,5 +1,5 @@
 ---
-title: Requesting a New Project
+title: Request a new project
 created_at: '2026-10-27'
 tags:
 - how-to
@@ -17,8 +17,8 @@ There are three ways to get a new project:
 | [Apply to a call](#apply-to-a-call) | Your organisation runs a call for proposals. No organisation runs one at present. |
 
 Whichever route you use, you become the project's project manager.
-An organisation owner approves the allocation for it.
-REANNZ then reviews the allocation and makes recommendations if need be.
+An organisation owner approves the resource allocation for it.
+REANNZ then reviews the resource allocation and makes recommendations if need be.
 
 Organisation owners, see [For organisation owners](#for-organisation-owners).
 
@@ -111,39 +111,15 @@ REANNZ reviews those orders and makes recommendations if need be.
 
 ## Order a resource allocation
 
-Your project needs a project code before you order.
-A sync job assigns the code, usually within an hour of creating the project.
-
-1. Open your project and go to the **REANNZ Marketplace**.
-2. Choose the offering, for example **Mahuika**.
-3. Next to the resource name, click **Suggest name**.
-   The suggested name should start with your project code, for example `bsi0NNNN-1`.
-   If it starts with your project name instead, the code is not ready yet.
-   Leave the order form and try again later.
-4. Enter the limits you need.
-5. Under **Final configuration**, set a **Start date** if the allocation should wait until a later date.
-   Leave it blank to have it set up as soon as the order is approved.
-   See [Choose a start date](track-order.md#choose-a-start-date).
-6. Submit the order.
-
-The order goes to an organisation owner at your institution for approval.
-REANNZ then reviews it and makes recommendations if need be.
-The allocation is set up after that review,
-or on the start date if you set one.
-It is ready once REANNZ marks the order done.
-
-!!! note "Check the order status in the portal"
-    The portal sends no email when REANNZ finishes its review, when provisioning finishes,
-    or when a limit change completes.
-    It also sends no email when an order is declined, so ask your organisation owner for the outcome.
-    Check the resource instead. It shows **OK** when the allocation is ready.
+Once the project exists, order a resource allocation for it.
+See [Order a resource allocation](order-allocation.md).
 
 ## For organisation owners
 
 As an organisation owner, you share your organisation's link,
 approve project requests that come through it,
 and create projects for researchers who ask you.
-You also approve the allocation order for each new project.
+You also approve the resource allocation order for each new project.
 See [Approve an order](../access-enablers/approve-requests.md#approve-an-order).
 For all of this on one page, see [Create projects](../access-enablers/create-projects.md).
 
@@ -193,7 +169,7 @@ When you approve, the portal creates the project and emails the requester.
 With a link that is approved automatically, there is nothing to approve.
 The portal does not email you, so check **User permission requests** to see who has used it.
 
-Either way, the allocation order comes to you next.
+Either way, the resource allocation order comes to you next.
 See [Approve an order](../access-enablers/approve-requests.md#approve-an-order).
 
 ### Create a project
@@ -219,4 +195,4 @@ you can click **Add** → **Member** instead, find them under **User**,
 choose the role and click **Add role**.
 
 The project gets its project code automatically, as for a link.
-The researcher then orders the allocation, and the order comes to you.
+The researcher then orders the resource allocation, and the order comes to you.

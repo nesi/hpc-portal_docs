@@ -13,7 +13,7 @@ and find your way around it.
 You look, but you do not change anything, so you cannot break anything.
 
 It takes about 10 minutes.
-By the end you will know where your projects, team and allocations live.
+By the end you will know where your projects, team and resource allocations live.
 
 !!! info "Before you start"
     At present only members of Public Research Organisations can use the HPC Portal.
@@ -60,7 +60,7 @@ Look at the sidebar on the left. Its main sections are:
 
 - **Organisations** – the institutions you belong to.
 - **Projects** – every project you are a member of.
-- **Resources** – your allocations, grouped by type.
+- **Resources** – your resource allocations, grouped by type.
 - **REANNZ Marketplace** – the services on offer.
 
 Now look at the top of the page.
@@ -90,11 +90,11 @@ If **Projects** is empty, skip to [Next steps](#next-steps).
 
 ## Open a resource
 
-A resource is an allocation the project holds, for example compute on Mahuika or storage on Freezer.
+A resource, or resource allocation, is what the project holds, for example compute on Mahuika or storage on Freezer.
 
 1. Click the **Resources** tab.
 2. Click a resource to open it.
-3. Find the **Termination date**. This is when the allocation ends.
+3. Find the **Termination date**. This is when the resource allocation ends.
 4. Find current usage against each limit, then the **Usage history** chart.
 5. Click **Actions** to see what you can do.
    Close the menu without choosing anything.

@@ -1,6 +1,6 @@
 ---
-title: Monitor allocations with the API
-description: How access enablers use the HPC Portal API to watch allocations and end dates.
+title: Monitor resource allocations with the API
+description: How access enablers use the HPC Portal API to watch resource allocations and end dates.
 created_at: '2026-11-13'
 tags:
 - how-to
@@ -9,11 +9,11 @@ tags:
 ---
 
 The HPC Portal has a REST API at `https://hpc-portal.reannz.co.nz/api/`.
-As an organisation owner, you can use it to list your organisation's allocations,
+As an organisation owner, you can use it to list your organisation's resource allocations,
 their limits, their usage and their end dates.
 The API shows you the same data as the portal does.
 If you only need a one-off list, the REANNZ allocations page is quicker.
-See [Monitor allocation usage](allocation-usage.md).
+See [Monitor resource allocation usage](allocation-usage.md).
 
 ## Get an API token
 
@@ -29,7 +29,7 @@ Send the token in the `Authorization` header of each request:
 Authorization: Token <your-token>
 ```
 
-## List allocations ending soon
+## List resource allocations ending soon
 
 First, find your organisation's UUID:
 
@@ -38,14 +38,14 @@ curl -s -H "Authorization: Token $HPC_PORTAL_TOKEN" \
   "https://hpc-portal.reannz.co.nz/api/customers/?field=uuid&field=name"
 ```
 
-Then list its active allocations, the soonest end date first:
+Then list its active resource allocations, the soonest end date first:
 
 ```sh
 curl -s -H "Authorization: Token $HPC_PORTAL_TOKEN" \
   "https://hpc-portal.reannz.co.nz/api/marketplace-resources/?customer_uuid=<org-uuid>&state=OK&o=end_date&field=name&field=project_name&field=offering_name&field=end_date&field=limits&field=current_usages"
 ```
 
-Each allocation comes back like this:
+Each resource allocation comes back like this:
 
 ```json
 {
@@ -60,8 +60,8 @@ Each allocation comes back like this:
 
 | Parameter | Effect |
 | --- | --- |
-| `customer_uuid` | Only allocations in your organisation. |
-| `state=OK` | Only active allocations. Repeat `state` to add others, for example `state=Updating`. |
+| `customer_uuid` | Only resource allocations in your organisation. |
+| `state=OK` | Only active resource allocations. Repeat `state` to add others, for example `state=Updating`. |
 | `o=end_date` | Soonest end date first. Use `o=-end_date` for latest first. |
 | `field` | Return only the named fields. Leave it out to get every field. |
 
@@ -69,7 +69,7 @@ The API has no end date range filter.
 Sort by `end_date` and stop reading once the dates are far enough away.
 Results come in pages. Add `page_size=100` and follow the `Link` header for the next page.
 
-For an allocation close to its end date, ask its project manager to request an extension.
+For a resource allocation close to its end date, ask its project manager to request an extension.
 See [Extending a request](../project-managers/extend-request.md).
 
 ## Keep your token safe

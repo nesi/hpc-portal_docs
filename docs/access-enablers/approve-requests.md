@@ -27,7 +27,7 @@ Most portal emails do not repeat the request details.
 Log in to the portal to review them.
 
 End date change requests have no organisation-wide list.
-Open your organisation's **Resources** and check the allocations with the nearest **Termination date**.
+Open your organisation's **Resources** and check the resource allocations with the nearest **Termination date**.
 
 ## New projects
 
@@ -56,7 +56,7 @@ To see who has used a link:
 2. Click the **Group invitations** tab.
 3. Expand the invitation to see its requests.
 
-The new project has no allocation yet.
+The new project has no resource allocation yet.
 Its project manager orders one from the **REANNZ Marketplace**,
 and that order comes to you. See [Approve an order](#approve-an-order).
 
@@ -93,7 +93,7 @@ Orders you place yourself skip your approval step.
 4. Confirm.
 
 The new end date applies at once.
-It does not change the allocation's limits.
+It does not change the resource allocation's limits.
 
 To check usage before you decide, use the **Usage history** chart on the resource page
 or **Actions** → **Show usage**.

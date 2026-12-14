@@ -3,7 +3,7 @@ title: Project managers and PIs
 created_at: '2026-11-23'
 tags:
 - project-manager
-description: A self-paced onboarding path for project managers and principal investigators (PIs) who request projects and allocations in the REANNZ HPC Portal.
+description: A self-paced onboarding path for project managers and principal investigators (PIs) who request projects and resource allocations in the REANNZ HPC Portal.
 ---
 
 You lead a project as its project manager. This is usually the principal investigator (PI).
@@ -20,16 +20,17 @@ Follow these steps in order. Each one builds on the last.
 
 ## Set up your project
 
-1. **[Request a new project](request-new-project.md)** and order an allocation.
-2. **[Track your order](track-order.md)** until the resource shows **OK**.
-3. **[Invite your team](invite-team.md)**.
+1. **[Request a new project](request-new-project.md)**.
+2. **[Order a resource allocation](order-allocation.md)** for it.
+3. **[Track your order](track-order.md)** until the resource shows **OK**.
+4. **[Invite your team](invite-team.md)**.
 
 You are set up when your resource shows **OK** and your team is under **Team** → **Active**.
 
 ## Later, when you need to
 
-- **[Check allocation usage](allocation-usage.md)** across all your allocations.
-- **[Change allocation limits](change-limits.md)** for more compute or storage.
-- **[Extend an end date](extend-request.md)** before the allocation ends.
+- **[Check resource allocation usage](allocation-usage.md)** across all your resource allocations.
+- **[Change resource allocation limits](change-limits.md)** for more compute or storage.
+- **[Extend an end date](extend-request.md)** before the resource allocation ends.
 
 Look up roles and screens in the [Portal reference](../getting-started/portal-reference.md).
