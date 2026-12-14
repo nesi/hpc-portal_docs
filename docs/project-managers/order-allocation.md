@@ -40,7 +40,7 @@ To change an allocation you already have, see [Change allocation limits](change-
    If it starts with your project name instead, the code is not ready yet.
    Leave the form and try again later.
    Keep the code at the start of the name.
-   The project code is your Slurm account,
+   On Mahuika, the project code is your Slurm account,
    and the resource name is where your team finds it.
 6. Enter your limits:
    - [TODO: compute field label] in RSU;
