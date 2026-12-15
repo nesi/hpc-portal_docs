@@ -77,7 +77,7 @@ Setup then starts automatically. You do not need to do anything.
 ## When the resource is ready
 
 The portal does not email you when REANNZ finishes its review or marks a new allocation done.
-It emails each project member when a limit change is done.
+It emails everyone on the project team when a limit change is done.
 Check the resource either way.
 See [Emails and support tickets](../getting-started/emails-and-tickets.md).
 

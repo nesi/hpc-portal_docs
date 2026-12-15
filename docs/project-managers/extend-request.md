@@ -90,7 +90,7 @@ REANNZ then reviews it and makes recommendations if need be.
 The new limits apply when REANNZ marks the order done.
 
 !!! note "Check the resource for the result"
-    The portal emails each project member when REANNZ marks a limit change done.
+    The portal emails everyone on the project team when REANNZ marks a limit change done.
     It sends no email when an order is declined, so ask your organisation owner for the outcome.
     Open the resource. It shows **OK** with the new limits when the change is in place.
     See [Emails and support tickets](../getting-started/emails-and-tickets.md).

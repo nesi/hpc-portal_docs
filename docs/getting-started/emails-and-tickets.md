@@ -29,7 +29,7 @@ and ask them to check your account.
 | An owner rejects the request | The project manager who asked | No |
 | The project manager withdraws the request | Nobody | No |
 | An owner sets the end date directly with **Set termination date** | Nobody | No |
-| The end date is 7 days away, then 1 day away | Each member of the project | No |
+| The end date is 7 days away, then 1 day away | Everyone on the project team | No |
 
 Only the person who asked is told of the outcome.
 Other project members are not emailed. Tell them yourself.
@@ -43,7 +43,7 @@ Other project members are not emailed. Tell them yourself.
 | An organisation owner approves an order | Nobody | Yes, the ticket is updated |
 | An owner or REANNZ declines an order | Nobody | Yes, the ticket is closed |
 | REANNZ marks a new allocation done | Nobody | Yes, the ticket is closed |
-| REANNZ marks a limit change done | Each member of the project | Yes, the ticket is closed |
+| REANNZ marks a limit change done | Everyone on the project team | Yes, the ticket is closed |
 
 Organisation owners are not emailed when an order waits for them.
 See [Review pending requests](../access-enablers/review-pending-requests.md)

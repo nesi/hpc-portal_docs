@@ -44,7 +44,7 @@ A limit change is an order.
 To follow its progress, see [Track an order](track-order.md).
 
 !!! note "Check the resource for the result"
-    The portal emails each project member when REANNZ marks the change done.
+    The portal emails everyone on the project team when REANNZ marks the change done.
     It sends no email when REANNZ finishes its review, or when an order is declined.
     Ask your organisation owner for the outcome of a declined order.
     See [Emails and support tickets](../getting-started/emails-and-tickets.md).
