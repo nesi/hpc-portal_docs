@@ -55,7 +55,14 @@ The **Pending** list shows open requests and **All** shows past ones.
 - An organisation owner at your institution reviews the request and approves or rejects it.
 - When approved, the new end date applies at once. REANNZ does not review end date changes, so there is no further step.
 - When rejected, the end date does not change.
+- The portal emails you when the request is approved or rejected.
+  It does not email other project members, so tell your team.
+- If an owner sets the date directly instead, the portal sends no email.
+- An end date change does not raise a support ticket.
 - Check the **End date change requests** tab on the resource to see the outcome.
+
+You get these emails only if email notifications are on for your account.
+See [Emails and support tickets](../getting-started/emails-and-tickets.md).
 
 If you are an organisation owner, see [Approving requests](../access-enablers/approve-requests.md).
 
@@ -83,8 +90,10 @@ REANNZ then reviews it and makes recommendations if need be.
 The new limits apply when REANNZ marks the order done.
 
 !!! note "Check the resource for the result"
-    The portal does not email you when REANNZ finishes its review or marks the order done.
+    The portal emails everyone on the project team when REANNZ marks a limit change done.
+    It sends no email when an order is declined, so ask your organisation owner for the outcome.
     Open the resource. It shows **OK** with the new limits when the change is in place.
+    See [Emails and support tickets](../getting-started/emails-and-tickets.md).
 
 ## Allocation size limits
 

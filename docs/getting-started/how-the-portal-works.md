@@ -91,16 +91,21 @@ Its project manager orders them, unless a call proposal ordered them already.
 
 ## What the portal tells you, and what it does not
 
-The portal emails organisation owners when a request needs them.
+The portal emails organisation owners about new project requests and end date requests.
+It does not email them about orders that wait for approval.
 It emails a reminder 7 days and 1 day before an end date.
 
 It does **not** email you when:
 
 - REANNZ finishes its review;
-- an order is done;
+- a new allocation is ready;
 - an order is declined.
 
+New orders and limit changes raise a ticket for the REANNZ Support Team.
+You do not get email from that ticket.
+
 Check the resource in the portal for the result.
+For the full list, see [Emails and support tickets](emails-and-tickets.md).
 
 ## Where to go next
 
