@@ -44,8 +44,10 @@ A limit change is an order.
 To follow its progress, see [Track an order](track-order.md).
 
 !!! note "Check the resource for the result"
-    The portal does not email you when REANNZ finishes its review or marks the order done.
-    It also sends no email when an order is declined, so ask your organisation owner for the outcome.
+    The portal emails each project member when REANNZ marks the change done.
+    It sends no email when REANNZ finishes its review, or when an order is declined.
+    Ask your organisation owner for the outcome of a declined order.
+    See [Emails and support tickets](../getting-started/emails-and-tickets.md).
     Open the resource. It shows **OK** with the new limits when the change is in place.
 
 Allocations are subject to the size and duration limits in force at the time.

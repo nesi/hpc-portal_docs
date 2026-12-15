@@ -18,10 +18,12 @@ Each type of request waits in its own place.
 
 | Request | Raised by | Email to you | Where to act |
 | --- | --- | --- | --- |
-| New resource | A project manager | Yes. The subject names the order. | Your organisation's **Resources** → **Orders**. See [Approve an order](#approve-an-order). |
-| Limit change | A project manager | Yes, as for a new resource. A limit change is an order. | As for a new resource. |
+| New resource | A project manager | No. Check **Orders**. | Your organisation's **Resources** → **Orders**. See [Approve an order](#approve-an-order). |
+| Limit change | A project manager | No. A limit change is an order. | As for a new resource. |
 | New project | A researcher, through a link that needs approval | Yes. | Your organisation's **Team** → **Group invitations**. See [Approve a project request](../project-managers/request-new-project.md#approve-a-project-request). |
 | End date change | A project manager | Yes. | The resource's **End date change requests** tab. See [Approve end dates](#approve-end-dates). |
+
+For every email the portal sends, see [Emails and support tickets](../getting-started/emails-and-tickets.md).
 
 Most portal emails do not repeat the request details.
 Log in to the portal to review them.
