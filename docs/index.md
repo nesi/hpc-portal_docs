@@ -9,7 +9,7 @@ The [REANNZ HPC Portal](https://hpc-portal.reannz.co.nz/) is where you manage
 HPC projects, team members and allocations on Mahuika and Freezer.
 
 !!! warning "Who can use the HPC Portal"
-    At present only members of Public Research Organisations have access.
+    At present only members of Public Research Organisations (PROs) have access. From 05 Jan 2027, members of NZ Universities will gain access.
     Everyone else should keep using [my.nesi.org.nz](https://my.nesi.org.nz).
     See [Logging in to my.nesi.org.nz](https://docs.nesi.org.nz/Getting_Started/my-nesi-org-nz/Logging_in_to_my-nesi-org-nz/).
 
