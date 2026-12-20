@@ -61,7 +61,7 @@ Go on to [order a resource allocation](#order-a-resource-allocation).
 **Needs approval.**
 The portal shows **Request submitted** and opens your permission requests.
 The **Status** column shows where your request is.
-You get an email when an owner approves or declines it.
+You get an email if an owner declines it. Approval sends no email.
 Once approved, the project appears under **Projects**.
 
 !!! warning "Always change the project name"
@@ -133,8 +133,7 @@ or on the start date if you set one.
 It is ready once REANNZ marks the order done.
 
 !!! note "Check the order status in the portal"
-    The portal sends no email when REANNZ finishes its review, when provisioning finishes,
-    or when a limit change completes.
+    The portal sends no email when REANNZ finishes its review or when provisioning finishes.
     It also sends no email when an order is declined, so ask your organisation owner for the outcome.
     Check the resource instead. It shows **OK** when the allocation is ready.
 
@@ -188,7 +187,7 @@ in your organisation.
 Approving it adds the requester to that project as project manager,
 instead of creating a new one.
 
-When you approve, the portal creates the project and emails the requester.
+When you approve, the portal creates the project. It does not email the requester, so tell them.
 
 With a link that is approved automatically, there is nothing to approve.
 The portal does not email you, so check **User permission requests** to see who has used it.
