@@ -14,7 +14,7 @@ To keep using an allocation past that date, ask for a new end date in the
 To make an allocation bigger or smaller, change its limits.
 
 These are two separate requests, approved by different people.
-To renew *and* grow an allocation, make both.
+To renew *and* grow an allocation, [order an allocation](#order-an-allocation) instead.
 
 !!! note "Renew your existing project"
     To renew a project, use the steps on this page.
@@ -30,15 +30,22 @@ To renew *and* grow an allocation, make both.
 - Request well ahead. Do not wait for a reminder.
 - The portal emails a reminder 7 days and 1 day before the end date.
 
+## Order an allocation
+
+If you need both a later end date and a bigger allocation, such as more compute or storage,
+order a new allocation.
+Follow the steps in [Order a resource allocation](request-new-project.md#order-a-resource-allocation).
+
 ## Extend the end date
 
+If you need more time but not a bigger allocation, ask for a new end date.
 Project managers can ask for a new end date.
 An organisation owner at your institution approves it.
 
 1. Log in to [https://hpc-portal.reannz.co.nz](https://hpc-portal.reannz.co.nz) with **Sign in with Tuakiri**.
    See [logging in to the HPC Portal](../getting-started/portal-overview.md#log-in).
 2. Open the resource: go to **Projects**, open your project, click the **Resources** tab and select the allocation.
-3. Click **Actions**, then **Request end date change**.
+3. Select the allocation you want to extend. Click **Actions**, then **Request end date change**.
 4. In **Requested end date**, pick the new end date.
 5. In **Comment**, explain why you need the extension.
    Whoever reviews it sees only the date and your comment, so include:
@@ -49,6 +56,29 @@ An organisation owner at your institution approves it.
 
 The request appears on the resource's **End date change requests** tab.
 The **Pending** list shows open requests and **All** shows past ones.
+
+## Change allocation limits
+
+If you need a bigger allocation but not a later end date, change its limits.
+Project managers can change limits, such as compute or storage.
+Project members cannot; ask your project manager.
+For the full steps, see [Change allocation limits](change-limits.md).
+
+1. Log in to [https://hpc-portal.reannz.co.nz](https://hpc-portal.reannz.co.nz) with **Sign in with Tuakiri**.
+   See [logging in to the HPC Portal](../getting-started/portal-overview.md#log-in).
+2. Open the resource: go to **Projects**, open your project, click the **Resources** tab and select the allocation.
+3. Click **Actions**, then **Change limits**.
+4. The **Change resource limits** dialog shows each component with its **Usage** and **Current limit**.
+   Enter the **New limit** for each component you want to change.
+5. Click **Request for a change**.
+
+The change goes to your organisation for approval.
+REANNZ then reviews it and makes recommendations if need be.
+The new limits apply when REANNZ marks the order done.
+
+!!! note "Check the resource for the result"
+    The portal does not email you when REANNZ finishes its review or marks the order done.
+    Open the resource. It shows **OK** with the new limits when the change is in place.
 
 ## After you send a request
 
@@ -65,26 +95,6 @@ you are an organisation owner and can set the date directly.
 If you do not know who approves requests at your institution,
 or the request is waiting too long,
 [Contact our Support Team](mailto:support@nesi.org.nz?subject=HPC%20Portal%20Request).
-
-## Change allocation limits
-
-Project managers can change limits, such as compute or storage.
-Project members cannot; ask your project manager.
-For the full steps, see [Change allocation limits](change-limits.md).
-
-1. Open the resource as above.
-2. Click **Actions**, then **Change limits**.
-3. The **Change resource limits** dialog shows each component with its **Usage** and **Current limit**.
-   Enter the **New limit** for each component you want to change.
-4. Click **Request for a change**.
-
-The change goes to your organisation for approval.
-REANNZ then reviews it and makes recommendations if need be.
-The new limits apply when REANNZ marks the order done.
-
-!!! note "Check the resource for the result"
-    The portal does not email you when REANNZ finishes its review or marks the order done.
-    Open the resource. It shows **OK** with the new limits when the change is in place.
 
 ## Allocation size limits
 
