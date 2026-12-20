@@ -7,18 +7,41 @@ tags:
 - project-member
 ---
 
-The HPC Portal manages your projects and allocations.
+The HPC Portal manages your projects and resource allocations.
 You run your work on Mahuika itself, through OnDemand or SSH.
 
 ## Before you start
 
-- You need a role on a project that holds a Mahuika allocation.
+- You need a role on a project that holds a Mahuika resource allocation.
   See [Accept a project invitation](accept-invitation.md).
 - You do not apply for an HPC account.
-  It is created for you when you join a project with an allocation.
+  It is created for you when you join a project with a resource allocation.
   This can take a short while.
 - Before you first connect, read
   [First Time Login](https://docs.nesi.org.nz/Getting_Started/Accessing_the_HPCs/First_Time_Login/).
+
+## Find your Slurm account
+
+Your project code is your Slurm account on Mahuika.
+You need it to submit jobs, for example `#SBATCH --account=bsi0NNNN`.
+
+The portal shows the project name, not the code.
+Find the code in the resource name instead:
+
+1. Log in to [https://hpc-portal.reannz.co.nz](https://hpc-portal.reannz.co.nz) with **Sign in with Tuakiri**.
+2. Go to **Projects**, open your project and click the **Resources** tab.
+3. Read the resource name.
+   The project code is the part before the hyphen.
+   For the resource name `bsi0NNNN-12345`, the project code and Slurm account is `bsi0NNNN`.
+
+If the name does not start with a code like this, ask your project manager.
+[TODO: confirm another place the code shows, for example a field on the resource page.]
+
+On Mahuika, this lists the Slurm accounts you can use:
+
+```sh
+sacctmgr show associations user=$USER format=account
+```
 
 ## Connect with OnDemand or Jupyter
 
@@ -42,7 +65,7 @@ For other ways to connect, see
 
 ## Get help
 
-- Questions about your project, its members or its allocation: ask your project manager.
+- Questions about your project, its members or its resource allocation: ask your project manager.
 - Problems with Mahuika or the portal:
   [Contact our Support Team](mailto:support@nesi.org.nz?subject=HPC%20Portal%20Request).
 - Outages and maintenance: see [System Status](https://docs.nesi.org.nz/Getting_Started/Getting_Help/System_Status/).

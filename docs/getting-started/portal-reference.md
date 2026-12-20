@@ -24,7 +24,7 @@ For a guided walk-through, see [Tour the HPC Portal](portal-overview.md).
 | --- | --- |
 | **Organisations** | The institutions you belong to. |
 | **Projects** | Every project you are a member of. |
-| **Resources** | Your allocations, grouped by type, for example **HPC** for Mahuika and **Storage** for Freezer. |
+| **Resources** | Your resource allocations, grouped by type, for example **HPC** for Mahuika and **Storage** for Freezer. |
 | **REANNZ Marketplace** | The services on offer. |
 | **Calls** | Calls for proposals and your proposals. |
 
@@ -47,7 +47,7 @@ Click **Details** to open a project.
 | Tab | Contents |
 | --- | --- |
 | **Project dashboard** | Description, team summary and usage views. |
-| **Resources** | The allocations the project holds. |
+| **Resources** | The resource allocations the project holds. |
 | **Team** | The project members. |
 | **Audit logs** | A record of changes to the project. |
 
@@ -63,7 +63,8 @@ Click **Details** to open a project.
 | Field | Meaning |
 | --- | --- |
 | Offering | The service, for example **Mahuika** or **Freezer**. |
-| **Termination date** | When the allocation ends. |
+| Name | Starts with the project code. In the name `bsi0NNNN-12345`, the project code is `bsi0NNNN`. On Mahuika, the project code is the Slurm account. |
+| **Termination date** | When the resource allocation ends. |
 | Usage | Current usage against each limit, for example compute, project storage and scratch storage. |
 | **Usage history** | A chart of usage over time. |
 | **Actions** | What you can do with the resource. Options depend on your role. |

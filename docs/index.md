@@ -6,7 +6,7 @@ hide:
 ---
 
 The [REANNZ HPC Portal](https://hpc-portal.reannz.co.nz/) is where you manage
-HPC projects, team members and allocations on Mahuika and Freezer.
+HPC projects, team members and resource allocations on Mahuika and Freezer.
 
 !!! warning "Who can use the HPC Portal"
     At present only members of Public Research Organisations (PROs) have access. From 05 Jan 2027, members of NZ Universities will gain access.
@@ -31,7 +31,7 @@ HPC projects, team members and allocations on Mahuika and Freezer.
     ---
 
     You lead a project.
-    Request projects and allocations, invite your team and extend end dates.
+    Request projects and resource allocations, invite your team and extend end dates.
 
     [Start the project manager path](project-managers/index.md)
 

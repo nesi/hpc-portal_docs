@@ -15,14 +15,14 @@ As an organisation owner, you can give a researcher a new project in two ways:
 | [Share the group invitation link](#share-a-group-invitation-link) | Researchers set up their own projects. |
 
 Either way, the researcher becomes the project's project manager.
-The new project has no allocation yet.
+The new project has no resource allocation yet.
 The project manager orders one, and the order comes to you.
 See [Approve an order](approve-requests.md#approve-an-order).
 
 For the researcher's side, see [Requesting a new project](../project-managers/request-new-project.md).
 
 !!! note "Renewals are not new projects"
-    To keep an existing project going, its project manager extends the allocation's end date.
+    To keep an existing project going, its project manager extends the resource allocation's end date.
     Do not create a new project for a renewal. A new project gets a new project code.
     See [Extending a request](../project-managers/extend-request.md).
 
@@ -89,7 +89,7 @@ If your organisation has no link, or you want it changed or cancelled,
 ## Choose how project requests are approved
 
 REANNZ recommends a link that is approved automatically.
-Researchers then go straight on to order an allocation,
+Researchers then go straight on to order a resource allocation,
 and you still approve that order before anything is allocated.
 
 Ask for a link that needs approval if your institution reviews

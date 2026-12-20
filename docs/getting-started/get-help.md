@@ -15,8 +15,8 @@ You can reach the REANNZ Support Team in two ways:
   You can follow it up in the portal.
 
 Both reach the same team. Use whichever suits you.
-Raise a request from an allocation's page when the problem is about that allocation.
-The portal then links your request to the allocation, its project and its organisation.
+Raise a request from a resource allocation's page when the problem is about that resource allocation.
+The portal then links your request to the resource allocation, its project and its organisation.
 
 Any project member, project manager or PI can raise a request.
 
@@ -39,15 +39,15 @@ Any project member, project manager or PI can raise a request.
 9. Optionally, attach a screenshot under **Attachments**.
 10. Click **Create**.
 
-## Raise a request about an allocation
+## Raise a request about a resource allocation
 
-1. Open the resource: go to **Projects**, open your project, click the **Resources** tab and select the allocation.
+1. Open the resource: go to **Projects**, open your project, click the **Resources** tab and select the resource allocation.
 2. Click the **Support** tab.
 3. Click **Create**.
    The dialog fills in the **Organization**, **Project** and **Affected resource** for you.
 4. Carry on from step 7 of [Raise a support request](#raise-a-support-request).
 
-The allocation's **Support** tab lists the requests raised about it.
+The resource allocation's **Support** tab lists the requests raised about it.
 
 ## Follow up a request
 
@@ -69,9 +69,9 @@ When we close the request, its **Status** changes to **Resolved**.
 Give us enough to act without asking you again:
 
 - your project code, for example `bsi0NNNN`;
-- the allocation name, if the problem is about one;
+- the resource allocation name, if the problem is about one;
 - the order, if it is about a request you made, and its state, for example **Erred**;
 - what you did, what you expected, and what happened instead;
 - the exact error text, or a screenshot.
 
-A request raised from an allocation's page already carries the project and allocation.
+A request raised from a resource allocation's page already carries the project and resource allocation.

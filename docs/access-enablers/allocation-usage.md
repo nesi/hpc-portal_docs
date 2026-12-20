@@ -1,6 +1,6 @@
 ---
-title: Monitor allocation usage
-description: How organisation owners see which allocations in their organisation are near or over their limits and export the list.
+title: Monitor resource allocation usage
+description: How organisation owners see which resource allocations in their organisation are near or over their limits and export the list.
 created_at: '2026-11-13'
 tags:
 - how-to
@@ -8,9 +8,9 @@ tags:
 - allocation
 ---
 
-The **REANNZ allocations** page shows every active allocation in your organisation,
+The **REANNZ allocations** page shows every active resource allocation in your organisation,
 with usage against each limit and the end date.
-Use it to spot allocations that are close to full or about to end.
+Use it to spot resource allocations that are close to full or about to end.
 
 ## Open the page
 
@@ -27,7 +27,7 @@ and does not bring you back.
 
 The tiles at the top count **Allocations**, those **At or above 80%** of a limit, and those **Over limit**.
 
-The table lists active allocations, the fullest first.
+The table lists active resource allocations, the fullest first.
 
 | Column | Meaning |
 | --- | --- |
@@ -36,7 +36,7 @@ The table lists active allocations, the fullest first.
 | Offering | For example **Mahuika** or **Freezer**. |
 | Usage vs limit | Usage against each limit, with its unit. |
 | Status | The highest percentage across the components. |
-| End date | When the allocation ends. |
+| End date | When the resource allocation ends. |
 
 To narrow the list:
 
